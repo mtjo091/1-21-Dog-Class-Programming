@@ -18,7 +18,7 @@ public:
     {
         name = n;
         age = a;
-        color = c;
+        color = c; // change color from bleed
     }
 
     // get function
